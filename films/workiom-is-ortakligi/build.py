@@ -6,8 +6,6 @@ GSAP = os.environ.get("GSAP_JS", "/tmp/claude-0/s/706096559607/scratchpad/hf/nod
 
 PROJECTS = {
   "ln-4x5-25s": dict(W=1080, H=1350, D=25.0, sq=False, mode="25"),
-  "ln-1x1-25s": dict(W=1080, H=1080, D=25.0, sq=True,  mode="25"),
-  "ln-4x5-15s": dict(W=1080, H=1350, D=15.0, sq=False, mode="15"),
 }
 
 FONTS = "".join(

@@ -15,178 +15,126 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1080px;overflow:hidden;background:#FBF8F4}
 #root{position:relative;width:1080px;height:1080px;overflow:hidden;color:#24003B;font-family:"Rubik",sans-serif;background:#FBF8F4}
-.layer{position:absolute;left:0;top:0;width:100%;height:100%}
+.layer{position:absolute;left:0;top:0;width:1080px;height:1080px}
 #bg{background:radial-gradient(560px 460px at 88% 8%,#E7D8FB,transparent),radial-gradient(560px 480px at 8% 96%,#D4F1EE,transparent),#FBF8F4}
-.scene{position:absolute;left:0;top:0;width:1080px;height:1080px}
+.abs{position:absolute}.c{text-align:center}
 .tile{background:#fff;border-radius:36px;box-shadow:0 26px 60px rgba(75,20,120,.15)}
-.tag{display:inline-block;font-size:28px;font-weight:700;letter-spacing:4px;color:#7A22D4;background:#EFE3FC;border-radius:30px;padding:10px 22px}
-h1{font-weight:800;font-size:76px;line-height:1.12;letter-spacing:-1px;text-align:left}
-h1 b{color:#9635F0;font-weight:800}
 .ln{display:block;overflow:hidden;padding:4px 0 10px}.ln>span{display:inline-block}
-.abs{position:absolute}
 .ic{width:68px;height:68px;border-radius:20px;display:grid;place-items:center;flex:none}.ic svg{width:36px;height:36px}
-.row{display:flex;gap:22px;align-items:center;background:#F4F1F8;border-radius:24px;padding:20px 24px;margin-top:14px;position:relative}
-.row b{display:block;font-size:34px;font-weight:600}.row .sub{font-size:28px;color:#5B4A6E;display:block}
-.subs{position:relative;height:36px;width:480px}.subs span{position:absolute;left:0;top:0;white-space:nowrap}
-.lbl{font-size:22px;font-weight:700;letter-spacing:4px;color:#6B5A80;margin:26px 0 8px}
-.badge{font-weight:700;font-size:28px;color:#0B6F64;background:#D8F5F0;border-radius:40px;padding:12px 26px;display:flex;align-items:center;gap:12px;height:56px}
-.badge u{width:14px;height:14px;border-radius:50%;background:#14B8A6}
-.field{background:#F4F1F8;border-radius:22px;padding:16px 24px;margin-top:18px}.field small{display:block;font-size:20px;font-weight:700;letter-spacing:3px;color:#6B5A80}.field div{font-size:31px;font-weight:600;margin-top:4px;white-space:nowrap}
-.chips{display:flex;gap:10px;margin-left:auto}.chips u{width:46px;height:46px;border-radius:14px;background:#DBE7FE;display:grid;place-items:center;color:#fff;font-size:26px;font-weight:700;text-decoration:none}
-.disc{position:absolute;border-radius:50%;background:radial-gradient(circle,#EFE3FC 0 46%,#F6EFFD 47% 100%)}
-.core{position:absolute;width:300px;height:300px;border-radius:50%;background:#fff;box-shadow:0 26px 60px rgba(75,20,120,.22);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-size:30px;font-weight:700}
-.core .ic{width:64px;height:64px}
-.bead{position:absolute;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(75,20,120,.16);padding:18px 26px;display:flex;align-items:center;gap:16px;font-size:29px;font-weight:600;white-space:nowrap}
-.bead i{width:42px;height:42px;border-radius:12px;flex:none}
-.dot{position:absolute;width:26px;height:26px;border-radius:50%}
-.cols{position:absolute;left:70px;right:70px;bottom:90px;display:flex;gap:22px;align-items:flex-end}
-.col{flex:1 1 0;min-width:0;border-radius:30px;box-shadow:0 22px 50px rgba(75,20,120,.15);padding:28px 20px;display:flex;flex-direction:column;gap:16px;background:#fff;position:relative}
-.col b{font-size:30px;line-height:1.15;font-weight:700}.col .ic{width:64px;height:64px}
-.col .cap{font-size:28px;font-weight:600;line-height:1.2}
-.prow{display:flex;align-items:center;gap:20px;background:#F4F1F8;border-radius:22px;padding:22px 26px;margin-top:14px;font-size:29px}
-.prow b{flex:1.1;font-size:31px;font-weight:600}.prow .st{position:relative;flex:1.3;height:44px}
-.pill{position:absolute;left:0;top:0;font-weight:700;font-size:28px;border-radius:30px;padding:8px 20px;white-space:nowrap}
-.prow .r{flex:.7;color:#5B4A6E;text-align:right}
-.toast{position:absolute;left:50px;background:#fff;border-radius:30px;box-shadow:0 26px 60px rgba(75,20,120,.25);padding:26px 40px 26px 26px;display:flex;gap:26px;align-items:center}
-.toast b{display:block;font-size:36px;font-weight:700}.toast .t2{font-size:30px;color:#0B6F64;font-weight:600}
-.shield{width:84px;height:84px;border-radius:26px;display:grid;place-items:center;background:#D8F5F0;color:#14B8A6}.shield svg{width:46px;height:46px}
-#g7{background:#24003B;color:#fff}
-.lockup{position:absolute;left:0;width:100%;text-align:center}
-.lockup img{width:560px;display:block;margin:0 auto}
-.prog{color:#FDBD10;font-weight:700;font-size:28px;letter-spacing:5px}
-.slogan{font-size:58px;font-weight:700;line-height:1.16;margin:34px 80px 0}
-.slogan .ln{text-align:center}
-.url{margin-top:50px;font-size:34px;font-weight:500;color:#E6D6FA}
 #strip{position:absolute;left:0;right:0;bottom:0;height:14px;display:flex}#strip s{flex:1}
 #bug{position:absolute;left:70px;top:62px;height:46px}
+.lockup{position:absolute;left:0;width:1080px;text-align:center;color:#fff}
+.lockup img{display:block;margin:0 auto}
+.prog{color:#FDBD10;font-weight:700;font-size:28px;letter-spacing:5px}
+.slogan{font-weight:700;line-height:1.16}.slogan .ln{text-align:center}
+.url{font-weight:500;color:#E6D6FA}
+
+.disc{position:absolute;border-radius:50%;transform-origin:50% 50%}
+.pill{position:absolute;background:#fff;border-radius:26px;box-shadow:0 18px 40px rgba(75,20,120,.16);padding:16px 26px;display:flex;align-items:center;gap:16px;font-size:29px;font-weight:600;white-space:nowrap}
+.pill i{width:40px;height:40px;border-radius:12px;flex:none}
+.lab{position:absolute;left:70px;top:58px;height:96px;width:700px;overflow:hidden}
+.lab span{position:absolute;left:0;top:0;font-size:72px;font-weight:800;letter-spacing:-1px;line-height:96px;white-space:nowrap}
+#yr{position:absolute;right:70px;top:66px;height:72px;width:190px;background:#fff;border-radius:36px;box-shadow:0 18px 40px rgba(75,20,120,.14);overflow:hidden}
+#yr span{position:absolute;left:0;top:0;width:190px;text-align:center;font-size:40px;font-weight:700;line-height:72px}
+.chip{position:absolute;background:#fff;border-radius:30px;box-shadow:0 14px 30px rgba(75,20,120,.2);padding:12px 26px;font-size:28px;font-weight:700;white-space:nowrap}
+.msg{position:absolute;left:0;width:1080px;top:250px;text-align:center}
+.msg h1{font-size:80px;font-weight:800;line-height:1.1;letter-spacing:-1px}.msg h1 b{color:#9635F0;font-weight:800}
 </style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="25.0" data-width="1080" data-height="1080">
-  <div id="bg" class="layer clip" data-start="0" data-duration="25.0" data-track-index="0"></div>
-  <img id="bug" class="clip" src="assets/brand/workiom-logo-on-light.svg" alt="Workiom" data-start="0" data-duration="4.80" data-track-index="9">
 
-  <div id="g12" class="scene clip" data-start="0" data-duration="5.20" data-track-index="1">
-    <div id="q" class="abs tile" style="left:100px;top:410px;width:880px;padding:50px 56px;transform-origin:50% 50%">
-      <span class="tag">MÜŞTERİ</span>
-      <div id="qt" style="font-size:66px;font-weight:700;line-height:1.14;margin-top:22px">Yapay Zekayı İşimize Nasıl Katarız?</div>
-      <div id="dots" style="display:flex;gap:12px;margin-top:32px"><u style="width:18px;height:18px;border-radius:50%;background:#9635F0"></u><u style="width:18px;height:18px;border-radius:50%;background:#9635F0"></u><u style="width:18px;height:18px;border-radius:50%;background:#9635F0"></u></div>
-    </div>
-    <div id="hl" data-layout-ignore data-layout-allow-overlap class="abs" style="left:80px;top:440px;width:920px">
-      <h1><span class="ln"><span>Cevabı İlk Toplantıda</span></span><span class="ln"><span><b id="canli" style="position:relative;display:inline-block;isolation:isolate">Canlı<i id="und" style="position:absolute;left:0;right:0;bottom:-2px;height:12px;border-radius:8px;background:#FDBD10;opacity:.0;transform-origin:0 50%;z-index:-1"></i></b> Kurun</span></span></h1>
-    </div>
+<div id="bg" class="layer clip" data-start="0" data-duration="25.0" data-track-index="0"></div>
+<img id="bug" class="clip" src="assets/brand/workiom-logo-on-light.svg" alt="Workiom" data-start="0" data-duration="2.9" data-track-index="9">
+<div id="stage" class="layer clip" data-start="0" data-duration="22.4" data-track-index="1">
+  <div id="rings" class="abs" style="left:0;top:0;width:1080px;height:1080px;transform-origin:540px 600px">
+    <div class="disc" id="band" style="left:140px;top:200px;width:800px;height:800px;background:#FDBD10;"></div><div class="disc" id="ring3" style="left:210px;top:270px;width:660px;height:660px;background:#D8F5F0;"></div><div class="disc" id="ring2" style="left:280px;top:340px;width:520px;height:520px;background:#DBE7FE;"></div><div class="disc" id="ring1" style="left:350px;top:410px;width:380px;height:380px;background:#EFE3FC;"></div>
+    <div class="disc" id="core" style="left:420px;top:480px;width:240px;height:240px;background:#fff;box-shadow:0 26px 60px rgba(75,20,120,.22)"></div>
+    <div id="w" data-layout-ignore data-layout-allow-overlap class="abs c" style="left:0;top:510px;width:1080px;height:180px;line-height:180px;font-size:150px;font-weight:800;letter-spacing:-2px;transform-origin:50% 50%">Müşteri<span class="per" style="color:#9635F0">.</span></div>
   </div>
-
-  <div id="g3" class="scene clip" data-start="4.40" data-duration="7.60" data-track-index="2">
-    <div id="card" class="abs tile" style="left:100px;top:190px;width:880px;padding:44px;transform-origin:50% 50%">
-      <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:46px;font-weight:700">Satın Alma Talebi</div><div style="font-size:28px;color:#5B4A6E;margin-top:6px">Toplantıda Birlikte Kuruldu</div></div><div class="badge" id="live"><u></u>Canlıda</div></div>
-      <div class="field" id="field"><div id="fieldv">Yedek Parça Alımı · Üretim</div></div>
-      
-      <div class="row" id="r1"><i class="ic " style="background:#9635F0"><svg viewBox="0 0 24 24"><path d="M7 4h7l4 4v12H7z" fill="#fff"/></svg></i><div><b>Talep Oluşturuldu</b><span class="sub">Formdan Otomatik Kayıt</span></div></div>
-      <div class="row" id="r2"><i class="ic " style="background:#FF0073"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="3.4" fill="#fff"/><path d="M5.5 20c.8-4 3.3-5.6 6.5-5.6s5.7 1.6 6.5 5.6z" fill="#fff"/></svg></i><div><b>Yönetici Onayı</b><span class="sub">Onaylandı</span></div></div>
-      <div class="row" id="r3"><i class="ic " style="background:#4E86F7"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="#fff"/></svg></i><div><b>Satın Alma Agent'ı</b><div class="subs"><span class="sub" id="s3a">3 Tedarikçiden Teklif İstedi</span><span class="sub" id="s3b" style="opacity:0">Teklifleri Takip Ediyor</span></div></div><div class="chips" id="chips"><u>✓</u><u>✓</u><u>✓</u></div></div>
-      <div class="row" id="r4"><i class="ic " style="background:#14B8A6"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v10l-8 4-8-4V7z" fill="#fff"/></svg></i><div><b>Sipariş Oluşturuldu</b><span class="sub">Teslimat Takibi Başladı</span></div></div>
-    </div>
-  </div>
-
-  <div id="g4" class="scene clip" data-start="11.40" data-duration="3.50" data-track-index="3">
-    <div class="abs" id="h4" style="left:80px;top:60px;width:920px"><h1 style="font-size:60px"><span class="ln"><span>Bir Departmandan</span></span><span class="ln"><span><b>Şirket Geneline</b></span></span></h1></div>
-    <div class="disc" id="disc" style="left:260px;top:320px;width:560px;height:560px"></div>
-    <div class="core" id="core" style="left:390px;top:450px"><i class="ic " style="background:#FF0073"><svg viewBox="0 0 24 24"><path d="M7 4h7l4 4v12H7z" fill="#fff"/></svg></i><span>Satın Alma</span></div>
-    <div class="dot" id="d0" style="left:384px;top:496px;background:#B845C4"></div><div class="dot" id="d1" style="left:696px;top:496px;background:#0A6CF0"></div><div class="dot" id="d2" style="left:354px;top:627px;background:#9635F0"></div><div class="dot" id="d3" style="left:726px;top:627px;background:#1B4BA8"></div><div class="dot" id="d4" style="left:540px;top:788px;background:#E4007F"></div>
-    <div class="bead" id="b0" style="left:240px;top:400px"><i style="background:#B845C4"></i>İK İşe Alım</div><div class="bead" id="b1" style="left:840px;top:400px"><i style="background:#0A6CF0"></i>Proje Yönetimi</div><div class="bead" id="b2" style="left:205px;top:648px"><i style="background:#9635F0"></i>Sözleşmeler</div><div class="bead" id="b3" style="left:875px;top:648px"><i style="background:#1B4BA8"></i>Fatura Onayı</div><div class="bead" id="b4" style="left:540px;top:864px"><i style="background:#E4007F"></i>Saha Operasyonu</div>
-  </div>
-
-  <div id="g5" class="scene clip" data-start="14.10" data-duration="5.10" data-track-index="4">
-    <div class="abs" id="h5" style="left:80px;top:60px;width:920px"><h1 style="font-size:60px"><span class="ln"><span>Her Müşteri,</span></span><span class="ln"><span><b>Büyüyen Bir İş İlişkisi</b></span></span></h1></div>
-    <div class="cols" id="cols"><div class="col" id="c0" style="height:250px;flex-grow:1"><i class="ic " style="background:#9635F0"><svg viewBox="0 0 24 24"><path d="M7 4h7l4 4v12H7z" fill="#fff"/></svg></i><b>İlk Proje</b></div><div class="col" id="c1" style="height:340px;flex-grow:1.1"><i class="ic " style="background:#4E86F7"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z" fill="#fff"/></svg></i><b>Genişleme</b></div><div class="col" id="c2" style="height:430px;flex-grow:1.2"><i class="ic " style="background:#14B8A6"><svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 016.6 4.7L21 9v-5l-2 2a9.5 9.5 0 00-7-3 9 9 0 109 9h-2.5A6.5 6.5 0 1112 5z" fill="#fff"/></svg></i><b>Yıllık Yenileme</b></div><div class="col" id="c3" style="height:520px;background:#FDBD10;flex-grow:1.45"><i class="ic " style="background:#24003B"><svg viewBox="0 0 24 24"><path d="M14.5 3a5 5 0 00-4.6 6.9L3.5 16.3l4.2 4.2 6.4-6.4A5 5 0 0021 9.5l-3 3-3-.5-.5-3 3-3A5 5 0 0014.5 3z" fill="#fff"/></svg></i><b>Hizmetleriniz</b><span class="cap" id="cap">Gelirin Tamamı Sizde</span></div></div>
-  </div>
-
-  <div id="g6" class="scene clip" data-start="18.40" data-duration="3.80" data-track-index="5">
-    <div class="abs" data-layout-ignore id="h6" style="left:80px;top:60px;width:920px"><h1 style="font-size:56px"><span class="ln"><span>Getirdiğiniz Müşteri</span></span><span class="ln"><span><b>Sizin Adınıza Korunur</b></span></span></h1></div>
-    <div id="plist" data-layout-ignore class="abs tile" style="left:100px;top:300px;width:880px;padding:36px"><div style="font-size:40px;font-weight:700">Fırsatlarım</div><div class="prow" id="pr0"><b>Yeni Müşteri</b><div class="st"><span class="pill" data-layout-allow-overlap id="pillA" style="background:#ECE7F3;color:#4D3A63">Onay Bekliyor</span><span class="pill" data-layout-allow-overlap id="pillB" style="background:#D8F5F0;color:#0B6F64">Korunuyor</span></div><span class="r">90 Gün</span></div><div class="prow" id="pr1"><b>Müşteri</b><div class="st"><span class="pill" style="background:#DBE7FE;color:#1C47A8">Demo Planlandı</span></div><span class="r">Sürüyor</span></div><div class="prow" id="pr2"><b>Müşteri</b><div class="st"><span class="pill" style="background:#FFF0C2;color:#7A5200">Teklif Aşamasında</span></div><span class="r">Sürüyor</span></div></div>
-    <div id="toast" data-layout-ignore class="toast" style="top:770px"><div class="shield" id="shield"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" fill="currentColor"/></svg></div><div><b>Fırsat Kaydı Onaylandı</b><span class="t2">90 Gün Koruma</span></div></div>
-  </div>
-
-  <div id="g7" class="scene clip" data-start="21.30" data-duration="3.70" data-track-index="6" style="clip-path:circle(0px at 118px 838px)">
-    <div class="lockup" style="top:310px">
-      <img id="logo" src="assets/brand/workiom-logo-on-dark.svg" alt="Workiom">
-      <div class="prog" id="prog" style="margin-top:46px">WORKİOM İŞ ORTAKLIĞI PROGRAMI</div>
-      <div class="slogan" id="slogan"><span class="ln"><span>Yapay Zeka ve Ekipler</span></span><span class="ln"><span>Aynı Takımda, İşler Yolunda</span></span></div>
-      <div class="url" id="url">workiom.com/tr/is-ortakligi</div>
-    </div>
-  </div>
-  <div id="strip" class="clip" data-start="0" data-duration="25.0" data-track-index="10"><s style="background:#FF0073"></s><s style="background:#9635F0"></s><s style="background:#4E86F7"></s><s style="background:#FDBD10"></s></div>
+  <div id="bir" class="abs c" style="left:0;top:390px;width:1080px;font-size:60px;font-weight:600;color:#6B5A80">Bir</div>
+  <div id="tease" class="abs c" style="left:0;top:710px;width:1080px;font-size:68px;font-weight:700;color:#9635F0">Dört Gelir Kaynağı.</div>
+  <div class="pill" id="t1" style="left:540px;top:410px"><i style="background:#E4007F"></i>Satın Alma</div>
+  <div class="pill" id="t2" style="left:304px;top:490px"><i style="background:#B845C4"></i>İK İşe Alım</div><div class="pill" id="t3" style="left:776px;top:490px"><i style="background:#0A6CF0"></i>Proje Yönetimi</div><div class="pill" id="t4" style="left:540px;top:860px"><i style="background:#1B4BA8"></i>Sözleşmeler</div>
+  <div id="b3" class="abs" style="left:826px;top:556px;width:88px;height:88px;border-radius:50%;background:#0A7F73;display:grid;place-items:center;box-shadow:0 14px 30px rgba(10,127,115,.35)"><svg viewBox="0 0 24 24" style="width:46px;height:46px"><path d="M12 5a7 7 0 016.6 4.7L21 9v-5l-2 2a9.5 9.5 0 00-7-3 9 9 0 109 9h-2.5A6.5 6.5 0 1112 5z" fill="#fff"/></svg></div>
+  <div class="chip" id="k1" style="left:540px;top:235px">Kurulum</div>
+  <div class="chip" id="k2" style="left:856px;top:782px">Entegrasyon</div>
+  <div class="chip" id="k3" style="left:224px;top:782px">Eğitim</div>
+  <div class="lab" id="lab0"><span style="color:#24003B">İlk Proje</span></div>
+  <div class="lab" id="lab1"><span style="color:#24003B">Genişleme</span></div>
+  <div class="lab" id="lab2"><span style="color:#24003B">Yıllık Yenileme</span></div>
+  <div class="lab" id="lab3"><span style="color:#24003B">Hizmetleriniz</span></div>
+  <div id="pill5" class="abs" style="left:70px;top:150px;background:#FDBD10;border-radius:30px;padding:10px 26px;font-size:30px;font-weight:700;white-space:nowrap;box-shadow:0 14px 30px rgba(180,120,0,.25)">Gelirin Tamamı Sizde</div>
+  <div id="yr"><span id="y1">1. Yıl</span><span id="y2">2. Yıl</span><span id="y3">3. Yıl</span><span id="y4">4. Yıl</span></div>
+  <div class="msg" id="msg" data-layout-ignore data-layout-allow-overlap><h1><span class="ln"><span>Müşterilerinizin</span></span><span class="ln"><span>Yapay Zeka Dönüşümüne</span></span><span class="ln"><span><b>Liderlik Edin</b></span></span></h1></div>
+</div>
+<div id="g7" class="layer clip" data-start="21.3" data-duration="3.7" data-track-index="6">
+  <div class="disc" id="rimY" style="left:-660px;top:-600px;width:2400px;height:2400px;background:#FDBD10"></div>
+  <div class="disc" id="rimD" style="left:-660px;top:-600px;width:2400px;height:2400px;background:#24003B"></div>
+  <div class="lockup" style="top:270px"><img id="logo" src="assets/brand/workiom-logo-on-dark.svg" alt="Workiom" style="width:500px">
+<div class="prog" id="prog" style="margin-top:46px">WORKİOM İŞ ORTAKLIĞI PROGRAMI</div>
+<div class="slogan" id="slogan" data-layout-ignore data-layout-allow-overlap style="font-size:56px;margin:32px 60px 0"><span class="ln"><span>Yapay Zeka ve Ekipler</span></span><span class="ln"><span>Aynı Takımda, İşler Yolunda</span></span></div>
+<div class="url" id="url" style="font-size:34px;margin-top:46px">workiom.com/tr/is-ortakligi</div></div>
+</div>
+<div id="strip" class="clip" data-start="0" data-duration="25.0" data-track-index="20"><s style="background:#FF0073"></s><s style="background:#9635F0"></s><s style="background:#4E86F7"></s><s style="background:#FDBD10"></s></div>
 </div>
 <script>
 (function(){
-  const T = {"carryA": 2.4, "carryB": 3.0, "hl": 3.0, "und": 3.8, "ex12": 4.4, "g3in": 4.4, "field": 5.4, "r": [5.9, 6.8, 7.7], "chipsOut": 8.1, "chipsBack": 9.0, "subSwap": 9.0, "r4": 9.5, "live": 10.1, "dolly": 11.0, "h4": 11.6, "beads": [12.0, 12.35, 12.7, 13.05, 13.4], "shape": 14.2, "h5": 14.85, "cols": [14.9, 15.4, 15.9, 16.4], "cap": 17.1, "ex5": 18.4, "g6in": 18.4, "list": [19.1, 19.4, 19.7], "toast": 19.8, "shield": 20.6, "iris": 21.3, "logo": 21.8, "prog": 22.0, "slogan": 22.2, "url": 22.7, "colDur": 0.8}, W=1080, H=1080, CY=600, TY=838, C1Y=800, SQ=true;
-  const tl = gsap.timeline({paused:true});
-  const q = (s)=>gsap.utils.toArray(s);
-  const dy = SQ?.8:1;
-  // ---- 1 · question (visible from frame 0 so the first frame works as a cover)
-  tl.fromTo("#q",{scale:.985},{scale:1,duration:.6,ease:"power2.out"},0);
-  tl.fromTo("#dots u",{opacity:.35},{opacity:1,duration:.3,ease:"sine.inOut",stagger:.25,repeat:1,yoyo:true},0.3);
-  // object carry: the question shrinks to the top, the answer opens below it
-  tl.to("#q",{y:-(SQ?270:330),scale:.62,duration:.6,ease:"power3.inOut"},T.carryA);
-  tl.to("#dots, #q .tag",{opacity:0,duration:.2,ease:"power2.out"},T.carryA);
-  tl.fromTo("#hl .ln > span",{yPercent:105},{yPercent:0,duration:.7,ease:"expo.out",stagger:.12},T.hl);
-  tl.fromTo("#und",{opacity:1,scaleX:0},{scaleX:1,duration:.45,ease:"power2.out"},T.und);
-  tl.to("#bug",{opacity:0,duration:.3,ease:"power2.out"},T.ex12);
-  tl.fromTo("#g12",{y:0},{y:-H,duration:.6,ease:"power3.inOut"},T.ex12);
-  // ---- 2 · proof moment: Satın Alma Talebi
-  tl.fromTo("#g3",{y:H},{y:0,duration:.6,ease:"power3.inOut"},T.g3in);
-  tl.fromTo("#field",{opacity:0,y:20},{opacity:1,y:0,duration:.35,ease:"power2.out"},T.field-.15);
-  tl.fromTo("#fieldv",{clipPath:"inset(0% 100% 0% 0%)"},{clipPath:"inset(0% 0% 0% 0%)",duration:.7,ease:"steps(20)"},T.field);
-  ["#r1","#r2","#r3"].forEach((s,i)=>tl.fromTo(s,{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power4.out"},T.r[i]));
-  tl.fromTo("#chips u",{x:-380,opacity:0},{x:0,opacity:1,duration:.6,ease:"power3.out",stagger:.1},T.chipsOut);
-  tl.to("#chips u",{backgroundColor:"#0A7F73",duration:.3,ease:"power2.inOut",stagger:.08},T.chipsBack);
-  tl.to("#s3a",{opacity:0,duration:.25,ease:"power2.out"},T.subSwap);
-  tl.to("#s3b",{opacity:1,duration:.25,ease:"power2.out"},T.subSwap+.1);
-  tl.fromTo("#r4",{opacity:0,y:36},{opacity:1,y:0,duration:.55,ease:"power4.out"},T.r4);
-  tl.fromTo("#live",{opacity:0,scale:.7},{opacity:1,scale:1,duration:.5,ease:"expo.out"},T.live);
-  // dolly-out: the card steps back and becomes one tile of the company
-  tl.to("#card",{scale:.3,opacity:0,duration:.8,ease:"power3.inOut"},T.dolly);
-  // ---- 3 · expansion: orbit of apps
-  tl.fromTo("#core",{scale:.5,opacity:0},{scale:1,opacity:1,duration:.5,ease:"power3.out"},T.dolly+.45);
-  tl.fromTo("#disc",{scale:.4,opacity:0},{scale:1,opacity:1,duration:.7,ease:"power3.out"},T.dolly+.45);
-  tl.fromTo("#h4 .ln > span",{yPercent:105},{yPercent:0,duration:.6,ease:"expo.out",stagger:.1},T.h4);
-
-  tl.fromTo("#b0",{xPercent:-50,yPercent:-50,x:300,y:200,opacity:0,scale:.4},{xPercent:-50,yPercent:-50,x:0,y:0,opacity:1,scale:1,duration:.6,ease:"power3.inOut"},T.beads[0]);
-  tl.fromTo("#d0",{xPercent:-50,yPercent:-50,scale:0,opacity:0},{xPercent:-50,yPercent:-50,scale:1,opacity:1,duration:.3,ease:"power2.out"},T.beads[0]+.5);
-  tl.fromTo("#b1",{xPercent:-50,yPercent:-50,x:-300,y:200,opacity:0,scale:.4},{xPercent:-50,yPercent:-50,x:0,y:0,opacity:1,scale:1,duration:.6,ease:"power3.inOut"},T.beads[1]);
-  tl.fromTo("#d1",{xPercent:-50,yPercent:-50,scale:0,opacity:0},{xPercent:-50,yPercent:-50,scale:1,opacity:1,duration:.3,ease:"power2.out"},T.beads[1]+.5);
-  tl.fromTo("#b2",{xPercent:-50,yPercent:-50,x:335,y:-48,opacity:0,scale:.4},{xPercent:-50,yPercent:-50,x:0,y:0,opacity:1,scale:1,duration:.6,ease:"power3.inOut"},T.beads[2]);
-  tl.fromTo("#d2",{xPercent:-50,yPercent:-50,scale:0,opacity:0},{xPercent:-50,yPercent:-50,scale:1,opacity:1,duration:.3,ease:"power2.out"},T.beads[2]+.5);
-  tl.fromTo("#b3",{xPercent:-50,yPercent:-50,x:-335,y:-48,opacity:0,scale:.4},{xPercent:-50,yPercent:-50,x:0,y:0,opacity:1,scale:1,duration:.6,ease:"power3.inOut"},T.beads[3]);
-  tl.fromTo("#d3",{xPercent:-50,yPercent:-50,scale:0,opacity:0},{xPercent:-50,yPercent:-50,scale:1,opacity:1,duration:.3,ease:"power2.out"},T.beads[3]+.5);
-  tl.fromTo("#b4",{xPercent:-50,yPercent:-50,x:0,y:-264,opacity:0,scale:.4},{xPercent:-50,yPercent:-50,x:0,y:0,opacity:1,scale:1,duration:.6,ease:"power3.inOut"},T.beads[4]);
-  tl.fromTo("#d4",{xPercent:-50,yPercent:-50,scale:0,opacity:0},{xPercent:-50,yPercent:-50,scale:1,opacity:1,duration:.3,ease:"power2.out"},T.beads[4]+.5);
-  // match-cut by shape: the orbit shrinks into the first step of the income staircase
-  tl.to("#h4",{opacity:0,duration:.2,ease:"power2.in"},T.shape);
-  tl.to("#g4",{x:-414,y:260,scale:.1,opacity:0,transformOrigin:"50% 50%",duration:.6,ease:"power3.in"},T.shape);
-  // ---- 4 · four income lines
-  tl.fromTo("#h5 .ln > span",{yPercent:105},{yPercent:0,duration:.6,ease:"expo.out",stagger:.1},T.h5);
-  for(let i=0;i<4;i++) tl.fromTo("#c"+i,{y:H*.4,opacity:0},{y:0,opacity:1,duration:T.colDur,ease:"sine.inOut"},T.cols[i]);
-  tl.fromTo("#cap",{opacity:0,y:10},{opacity:1,y:0,duration:.4,ease:"power2.out"},T.cap);
-  // ---- 5 · protected customer (parallax slide in, toast, iris out)
-  tl.to("#g5 #h5",{x:-260,opacity:0,duration:.4,ease:"power3.in"},T.ex5);
-  tl.to("#g5 #cols",{x:-1080,duration:.7,ease:"power3.inOut"},T.ex5);
-  tl.fromTo("#h6",{x:W*.4,opacity:0},{x:0,opacity:1,duration:.55,ease:"power3.out"},T.g6in+.25);
-  tl.fromTo("#plist",{x:W},{x:0,duration:.7,ease:"power3.inOut"},T.g6in);
-  ["#pr0","#pr1","#pr2"].forEach((s,i)=>tl.fromTo(s,{opacity:0,y:20},{opacity:1,y:0,duration:.4,ease:"power2.out"},T.list[i]));
-  tl.fromTo("#toast",{x:-W*.6,opacity:0},{x:0,opacity:1,duration:.6,ease:"power2.out"},T.toast);
-  tl.to("#pillA",{opacity:0,duration:.3,ease:"power2.inOut"},T.shield);
-  tl.fromTo("#pillB",{opacity:0},{opacity:1,duration:.3,ease:"power2.inOut"},T.shield);
-  tl.to("#shield",{backgroundColor:"#14B8A6",color:"#ffffff",duration:.4,ease:"power2.inOut"},T.shield);
-  tl.fromTo("#shield",{scale:1},{scale:1.12,duration:.2,ease:"power2.out",yoyo:true,repeat:1},T.shield);
-  // focal iris from the shield opens the closing frame
-  tl.fromTo("#g7",{clipPath:"circle(0px at 118px "+TY+"px)"},{clipPath:"circle(1900px at 118px "+TY+"px)",duration:.8,ease:"power2.inOut"},T.iris);
-  // ---- 6 · close
-  tl.fromTo("#logo",{opacity:0,scale:.96},{opacity:1,scale:1,duration:.7,ease:"expo.out"},T.logo);
-  tl.fromTo("#prog",{opacity:0,y:14},{opacity:1,y:0,duration:.5,ease:"power2.out"},T.prog);
-  tl.fromTo("#slogan .ln > span",{yPercent:105},{yPercent:0,duration:.7,ease:"expo.out",stagger:.12},T.slogan);
-  tl.fromTo("#url",{opacity:0},{opacity:1,duration:.5,ease:"power2.out"},T.url);
-  tl.to({}, {duration:.01}, 25.0-.01);
-  window.__timelines = window.__timelines || {};
-  window.__timelines["main"] = tl;
+  const tl=gsap.timeline({paused:true});
+  const q=(s)=>gsap.utils.toArray(s);
+  const CY=600;
+  const centered=["#t1","#t2","#t3","#t4"];
+  centered.forEach(s=>tl.set(s,{xPercent:-50,yPercent:-50,opacity:0},0));
+  ["#k1","#k2","#k3"].forEach(s=>tl.set(s,{xPercent:-50,yPercent:-50,opacity:0},0));
+  tl.set("#b3",{opacity:0},0); tl.set("#pill5",{opacity:0},0);
+  ["#ring1","#ring2","#ring3","#band","#core"].forEach(s=>tl.set(s,{opacity:0},0));
+  ["#lab0 span","#lab1 span","#lab2 span","#lab3 span"].forEach(s=>tl.set(s,{yPercent:110},0));
+  ["#y2","#y3","#y4"].forEach(s=>tl.set(s,{yPercent:110},0));
+  tl.set("#yr",{opacity:0},0); tl.set("#msg .ln > span",{yPercent:110},0);
+  const flip=(a,b,t,d,e)=>{tl.to("#y"+a,{yPercent:-110,duration:d,ease:e},t);tl.fromTo("#y"+b,{yPercent:110},{yPercent:0,duration:d,ease:e},t);};
+  const lab=(a,b,t)=>{ if(a!==null) tl.to("#lab"+a+" span",{yPercent:-110,duration:.35,ease:"power2.in"},t); tl.fromTo("#lab"+b+" span",{yPercent:110},{yPercent:0,duration:.5,ease:"power3.out"},t+.15); };
+  // 1 · seed (cover frame: everything legible at t=0)
+  tl.fromTo("#bir, #w, #tease",{y:14},{y:0,duration:.6,ease:"circ.out",stagger:.1},0);
+  tl.to("#bir, #tease, #w .per",{opacity:0,duration:.3,ease:"power2.in"},2.0);
+  tl.fromTo("#core",{scale:0,opacity:0},{scale:1,opacity:1,duration:.7,ease:"circ.out"},2.1);
+  tl.to("#w",{scale:.24,duration:.7,ease:"power3.inOut"},2.1);
+  tl.to("#bug",{opacity:0,duration:.3,ease:"power2.out"},2.6);
+  // 2 · İlk Proje
+  lab(null,0,2.8);
+  tl.fromTo("#yr",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.4,ease:"circ.out"},3.0);
+  tl.fromTo("#ring1",{scale:.5,opacity:0},{scale:1,opacity:1,duration:1.0,ease:"sine.out"},3.0);
+  tl.fromTo("#t1",{y:190,opacity:0,scale:.5},{y:0,opacity:1,scale:1,duration:.8,ease:"sine.out"},3.8);
+  // tick: time-lapse into year 2
+  tl.fromTo("#stage",{scale:1},{scale:1.015,duration:.18,ease:"power2.out",yoyo:true,repeat:1,transformOrigin:"50% 50%"},6.95);
+  flip(1,2,7.0,.35,"circ.out");
+  // 3 · Genişleme
+  lab(0,1,6.9);
+  tl.fromTo("#ring2",{scale:.5,opacity:0},{scale:1,opacity:1,duration:.9,ease:"power1.inOut"},7.2);
+  ["#t2","#t3","#t4"].forEach((s,i)=>tl.fromTo(s,{x:-320,opacity:0},{x:0,opacity:1,duration:.7,ease:"power1.inOut"},7.7+i*.25));
+  centered.forEach((s,i)=>tl.to(s,{x:90,opacity:0,duration:.4,ease:"power2.in"},10.1+i*.05));
+  // 4 · Yıllık Yenileme
+  lab(1,2,10.5);
+  flip(2,3,10.9,.5,"expo.inOut");
+  tl.fromTo("#ring3",{scale:.5,opacity:0},{scale:1,opacity:1,duration:.9,ease:"expo.inOut"},11.0);
+  tl.fromTo("#b3",{scale:0,opacity:0},{scale:1,opacity:1,duration:.5,ease:"power3.out"},11.9);
+  flip(3,4,13.0,.5,"expo.inOut");
+  tl.fromTo("#b3",{scale:1},{scale:1.25,duration:.2,ease:"power2.out",yoyo:true,repeat:1},13.1);
+  // 5 · Hizmetleriniz: the yellow band wraps every ring
+  tl.fromTo("#band",{opacity:0,scale:.825},{opacity:1,scale:1,duration:.8,ease:"power3.out"},14.5);
+  lab(2,3,14.9);
+  tl.fromTo("#pill5",{opacity:0,scale:.8},{opacity:1,scale:1,duration:.5,ease:"power3.out"},15.4);
+  ["#k1","#k2","#k3"].forEach((s,i)=>tl.fromTo(s,{y:24,opacity:0},{y:0,opacity:1,duration:.5,ease:"power3.out"},15.8+i*.3));
+  // 6 · line to horizon, then the message
+  tl.to("#lab3 span",{yPercent:-110,duration:.35,ease:"power2.in"},18.7);
+  tl.to("#pill5, #yr, #k1, #k2, #k3, #b3",{opacity:0,duration:.35,ease:"power2.in"},18.7);
+  tl.to("#rings",{scaleY:.012,duration:.8,ease:"power3.inOut"},18.9);
+  tl.fromTo("#msg .ln > span",{yPercent:110},{yPercent:0,duration:.7,ease:"power2.out",stagger:.12},19.1);
+  // 7 · ring mask: yellow rim leads the night-purple ring
+  tl.fromTo("#rimY",{scale:0},{scale:1,duration:.8,ease:"power2.inOut"},21.4);
+  tl.fromTo("#rimD",{scale:0},{scale:1,duration:.8,ease:"power2.inOut"},21.52);
+  tl.fromTo("#logo",{opacity:0,scale:.96},{opacity:1,scale:1,duration:.6,ease:"expo.out"},22.0);
+  tl.fromTo("#prog",{opacity:0,y:14},{opacity:1,y:0,duration:.45,ease:"power2.out"},22.15);
+  tl.fromTo("#slogan .ln > span",{yPercent:110},{yPercent:0,duration:.6,ease:"expo.out",stagger:.1},22.3);
+  tl.fromTo("#url",{opacity:0},{opacity:1,duration:.4,ease:"power2.out"},22.6);
+  tl.to({}, {duration:.01}, 24.99);
+  window.__timelines=window.__timelines||{}; window.__timelines["main"]=tl;
 })();
 </script></body></html>
