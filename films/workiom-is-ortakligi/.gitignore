@@ -1,0 +1,3 @@
+projects/*/.hyperframes/
+projects/*/renders/
+renders/strip-*.png

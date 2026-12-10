@@ -94,3 +94,10 @@ Aynı ledger ve süreler. Yalnızca yerleşim yeniden akar: başlıklar üstte t
 | 5 | 0:11 | 1.5 | Portal bildirimi: Fırsat Kaydı Onaylandı · 90 Gün Koruma |
 | 6 | 0:12.5 | 2.5 | Kapanış |
 Geçişler: object-carry, push-slide, dolly-out, match-cut-shape, focal-iris (parallax-slide çıkar).
+
+## Build notları (Aşama 5)
+Okuma süresi denetimi (`hyperframes check`) kapanış satırlarının en az 2 sn, her etiketin kelime başına ~0,3 sn ekranda kalmasını istedi. Süreler buna göre kaydı. Gerçek kare başlangıçları (25 sn sürüm): 1 soru 0:00 · 2 cevap 0:03 · 3 kanıt 0:04,4 · 4 genişleme 0:11 · 5 gelir 0:14,2 · 6 koruma 0:18,4 · 7 kapanış 0:21,3 (iris) ve logo 0:21,8.
+- Yeni bileşen netleşti: Uygulama Yörüngesi'nde halka dolumu yerine **boncuk dizisi**: her uygulama yörüngeye oturunca çekirdeğin çevresine kendi renginde bir nokta yerleşir (ilerleme çubuğu hissi vermemek için).
+- İlk karede (kapak) küçük Workiom logosu sol üstte durur; 0:04,4'te çıkar. Soru karosu 0. karede tam görünür.
+- Gece moru kapanış, turkuaz kalkandan açılan iris ile gelir.
+- 15 sn sürümde "Teklifleri Takip Ediyor" geçişi yok, portal listesi çok kısa.
