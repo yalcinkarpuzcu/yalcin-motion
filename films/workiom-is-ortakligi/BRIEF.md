@@ -26,7 +26,7 @@ theme: "(aşama 3'te seçilecek)"
 
 **Hikaye (öneri):** 1 Müşteri sorusu · 2 Canlı kurulum · 3 Departmandan şirket geneline · 4 Dört gelir kaynağı · 5 Fırsat kaydı koruması · 6 Kapanış (logo, program adı, slogan, adres; buton yok).
 
-**Bileşenler (aşama 2'de onaya gelecek):** hepsi stilize/kurgusal. Gerçek ekran taklidi yok. Şirket adları kurgusal (Anka Lojistik, Mavi Gıda...).
+**Bileşenler (aşama 2'de onaya gelecek):** hepsi stilize/kurgusal. Gerçek ekran taklidi yok. Şirket ve kişi adı kullanılmaz (gerçek ya da kurgusal); etiketler genel kalır.
 
 **Marka:**
 - Renk: #24003B zemin · #9635F0 mor · #4E86F7 mavi · #FF0073 pembe · #14B8A6 turkuaz · #FDBD10 sarı. Dört renkli şerit (pembe, mor, mavi, sarı) serbest.
@@ -60,14 +60,14 @@ Gerçek ürün ekranı yakalanmadı ve taklit edilmeyecek. Referans, landing say
 | 2 | **Satın Alma Talebi** kartı + akış satırları | **Kanıt bileşeni** | Toplantıda canlı kurulum: Talep → Yönetici Onayı → Satın Alma Agent'ı (üç tedarikçiden teklif ister) → Sipariş. Sonda "Canlıda" etiketi. (landing demo görseli ve "Agent'lar teklif ister, takip eder, hatırlatır" cümlesi) | Kurgusal, veri şekli gerçek |
 | 3 | **Uygulama Yörüngesi** (yeni bileşen) | Destek | Satın Almadan başlayıp İK İşe Alım, Proje Yönetimi, Sözleşmeler, Fatura Onayı, Saha Operasyonu'na yayılan uygulamalar, müşteri şirket çekirdeğinin etrafında. (carousel s.3, landing) | Kurgusal, yeni forge |
 | 4 | **Gelir Merdiveni** | Destek | 4 kaynak: İlk Proje, Genişleme, Yıllık Yenileme, Hizmetleriniz. Sonuncu "Gelirin Tamamı Sizde". Rakam, oran, para birimi yok. (carousel s.2-5, landing) | Kurgusal |
-| 5 | **Fırsat Kaydı Bildirimi** (portal toast + kısa liste) | Destek | "Fırsat Kaydı Onaylandı · 90 Gün Koruma" bildirimi, Anka Lojistik satırı "Korunuyor". (landing portal görseli, PDF s.8) | Kurgusal, kurgusal şirket adları |
+| 5 | **Fırsat Kaydı Bildirimi** (portal toast + kısa liste) | Destek | "Fırsat Kaydı Onaylandı · 90 Gün Koruma" bildirimi, şirket adı olmadan "Yeni Müşteri" satırı "Korunuyor". (landing portal görseli, PDF s.8) | Kurgusal, şirket adı yok |
 | 6 | **Marka kapanışı** | Marka | Resmi logo, program adı, slogan, `workiom.com/tr/is-ortakligi`. Buton yok. Dört renkli şerit. | Gerçek marka öğeleri |
 
 **Marka dosyaları (landing HTML'inden çıkarıldı, `assets/` altında):**
 - Logo, koyu zemin için (beyaz yazı): `assets/brand/img17_afe25782.png` (423x72)
 - Logo, açık zemin için (lacivert yazı): `assets/brand/img00_60dd3bbb.png` (539x84)
 - Rubik 400/500/600/700/800, `latin` ve `latin-ext` alt kümeleri (woff2): `assets/fonts/`
-- Kurgusal şirket adları: Anka Lojistik, Mavi Gıda, Kuzey Enerji, Defne Tekstil (referans kutusundaki gerçek müşteri logoları kullanılmaz).
+- **Şirket ve kişi adı yok** (gerçek ya da kurgusal). Etiketler genel: "Müşteri", "Yeni Müşteri", "Üretim", "Satın Alma". Gerçek müşteri logoları da kullanılmaz.
 
 **Açık noktalar**
 - Logolar raster PNG (yüksek çözünürlük için küçük). 1080 px videoda kapanışta büyütmek yumuşaklık yaratabilir. Vektör (SVG) logo dosyanız varsa isterim; yoksa kapanışta logoyu orijinal boyuta yakın tutarım.
