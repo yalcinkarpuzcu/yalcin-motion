@@ -17,6 +17,11 @@ theme: "(aşama 3'te seçilecek)"
 
 **Doğruluk kaynağı:** Workiom İş Ortaklığı Programı PDF'i + landing sayfası (workiom.com/tr). Kabiliyet, müşteri, rakam uydurulmaz.
 
+**Baz materyal: Carousel PDF (yatay, 7 sayfa).** Hikaye iskeleti ve görsel dil buradan alınır:
+- Yapı: 4 gelir kanalı (İlk satış/proje · Genişleme · Yıllık yenileme · Hizmetleriniz). Genişleme sahnesi carousel'in 6 uygulama ızgarasıdır: Satın Alma (başlangıç) + İK İşe Alım, Proje Yönetimi, Sözleşmeler, Fatura Onayı, Saha Operasyonu. Yenileme sahnesi 1.–4. yıl büyüyen sütunlardır (rakamsız). Hizmetler: süreç analizi, uygulama kurulumu, AI Agent kurulumu, entegrasyon, eğitim.
+- Görsel dil: yumuşak gölgeli beyaz kartlar, çerçevesiz, iki tonlu başlık (koyu + mor vurgu), koyu lacivert alt şerit, her uygulamaya ayrı renk kare. Brief'teki #24003B zemin ve marka renkleri korunur: açılış ve kapanış gece morunda, ürün sahneleri carousel'in açık kart diliyle.
+- Carousel'den alınmayanlar (brief kuralları üstündür): "satın, kazanın" dili, "no-code", "ajan", "Kaydırın" okları ve sayfa sayacı, "Uygulama başına ek ücret yok" gibi fiyat cümleleri, buton.
+
 **Kanıt anı:** Bir Workiom uygulamasının toplantıda canlı kurulması: Satın Alma Talebi → Yönetici Onayı → Satın Alma Agent'ı üç tedarikçiden teklif ister → Sipariş → "Canlıda".
 
 **Hikaye (öneri):** 1 Müşteri sorusu · 2 Canlı kurulum · 3 Departmandan şirket geneline · 4 Dört gelir kaynağı · 5 Fırsat kaydı koruması · 6 Kapanış (logo, program adı, slogan, adres; buton yok).
